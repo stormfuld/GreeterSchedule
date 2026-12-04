@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b35">
+  <meta name="description" content="December greeter schedule.">
+
+  <title>December Greeter Schedule</title>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #183b35;
+      --muted: #687873;
+      --paper: #fbfaf6;
+      --line: #e7e6de;
+      --accent: #f2f5ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 40px 18px;
+      background: #f0f2ed;
+      color: #202a27;
+      font-family: Inter, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(100%, 680px);
+      margin: 0 auto;
+    }
+
+    .schedule-card {
+      overflow: hidden;
+      border: 1px solid #e8e8df;
+      border-radius: 22px;
+      background: var(--paper);
+      box-shadow: 0 18px 55px rgba(24, 59, 53, 0.09);
+    }
+
+    .page-header {
+      padding: 38px 34px 30px;
+      background: var(--ink);
+      color: white;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #c8d9ce;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(32px, 7vw, 48px);
+      font-weight: 500;
+      letter-spacing: -0.035em;
+    }
+
+    .schedule {
+      padding: 12px 34px 24px;
+    }
+
+    .schedule-row {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      align-items: center;
+      gap: 18px;
+      min-height: 92px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .schedule-row:last-child {
+      border-bottom: none;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .day {
+      display: block;
+      margin-top: 3px;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 29px;
+      font-weight: 500;
+      letter-spacing: -0.03em;
+    }
+
+    .names {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .name {
+      display: inline-block;
+      padding: 9px 13px;
+      border: 1px solid #e3e8df;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #29463e;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .page-footer {
+      padding: 0 34px 26px;
+      color: #7b8780;
+      font-size: 12px;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 18px 12px;
+      }
+
+      .schedule-card {
+        border-radius: 17px;
+      }
+
+      .page-header {
+        padding: 30px 23px 25px;
+      }
+
+      .schedule {
+        padding: 8px 23px 18px;
+      }
+
+      .schedule-row {
+        grid-template-columns: 78px minmax(0, 1fr);
+        gap: 12px;
+        min-height: 88px;
+      }
+
+      .day {
+        font-size: 25px;
+      }
+
+      .name {
+        padding: 8px 11px;
+        font-size: 13px;
+      }
+
+      .page-footer {
+        padding: 0 23px 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <section class="schedule-card" aria-labelledby="page-title">
+
+      <header class="page-header">
+        <p class="eyebrow">Monthly Roster</p>
+        <h1 id="page-title">December Greeter Schedule</h1>
+      </header>
+
+      <section class="schedule" aria-label="Greeter assignments">
+
+        <article class="schedule-row">
+          <div class="date">
+            Sunday
+            <span class="day">1</span>
+          </div>
+          <div class="names">
+            <span class="name">Gary</span>
+            <span class="name">Annette</span>
+          </div>
+        </article>
+
+        <article class="schedule-row">
+          <div class="date">
+            Sunday
+            <span class="day">8</span>
+          </div>
+          <div class="names">
+            <span class="name">Alan</span>
+            <span class="name">Brenda C.</span>
+          </div>
+        </article>
+
+        <article class="schedule-row">
+          <div class="date">
+            Sunday
+            <span class="day">15</span>
+          </div>
+          <div class="names">
+            <span class="name">Aurèle</span>
+            <span class="name">Brenda L.</span>
+          </div>
+        </article>
+
+        <article class="schedule-row">
+          <div class="date">
+            Sunday
+            <span class="day">22</span>
+          </div>
+          <div class="names">
+            <span class="name">Carrie</span>
+            <span class="name">Jennifer</span>
+          </div>
+        </article>
+
+        <article class="schedule-row">
+          <div class="date">
+            Sunday
+            <span class="day">29</span>
+          </div>
+          <div class="names">
+            <span class="name">Gary</span>
+            <span class="name">Annette</span>
+          </div>
+        </article>
+
+      </section>
+
+      <footer class="page-footer">
+        Thank you to everyone!
+      </footer>
+
+    </section>
+  </main>
+</body>
+</html>
